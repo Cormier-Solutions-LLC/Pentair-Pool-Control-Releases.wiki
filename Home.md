@@ -11,6 +11,7 @@ Pentair Pool Control connects Home Assistant to a Pentair ScreenLogic or Intelli
 ## Guides
 
 - [[Native Alexa Skill]] covers the Alexa interaction model, AWS Lambda, account linking, and voice commands.
+- [[Standalone Alexa Bridge]] tracks the Docker option for direct ScreenLogic and IntelliCenter connections.
 - [[Alexa Smart Home and Emulated Hue]] covers Alexa device discovery and on/off alternatives.
 - [[Troubleshooting and Verification]] follows a request from Alexa through Home Assistant to the Pentair panel.
 - [[Releases and Maintenance]] explains the downloads, checksums, local tests, and release workflow.
