@@ -1,5 +1,7 @@
 **Pool Control** is a native Alexa Custom Skill for English (US). Alexa runs the project's Node.js handler in AWS Lambda. Lambda forwards a permitted request to Home Assistant over HTTPS using the linked user's access token. Home Assistant checks the alias and user permissions, then the Pentair adapter communicates with the panel.
 
+For the direct ScreenLogic or IntelliCenter connection with Docker, see [[Standalone Alexa Bridge]].
+
 ## Prepare Home Assistant
 
 1. Complete [[Install Home Assistant Integration]] with **v1.1.0 or later**. Confirm the actual entity IDs of the aliases you want the skill to use.

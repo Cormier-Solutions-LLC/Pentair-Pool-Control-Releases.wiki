@@ -20,8 +20,14 @@ Start at the panel and check each layer separately.
 | Alexa Smart Home or Hue lists duplicate devices | Compare Alexa's devices with the configured exposure list. Keep a single exposure or distinct names for controls you intentionally expose through multiple routes. |
 | Emulated Hue discovery finds nothing | Verify the Echo and bridge can reach one another on the local network, the bridge listens on port 80, and the selected entity is marked visible in the YAML. |
 
+## Check the standalone bridge
+
+1. Check the Docker process with `/healthz`. From the Docker host, use `--list-devices` to verify the selected platform and see the controller's IDs.
+2. Confirm Lambda can resolve and reach the HTTPS origin. Check the manual URL or the DNS SRV record and confirm the certificate matches the target. For LAN discovery, browse the mDNS service on a network that permits multicast.
+3. Verify the Alexa account is allowlisted and use a read-only voice command. For a first write, turn a configured light on and off under observation and compare with the panel. See [[Standalone Alexa Bridge]] for setup and signing-key configuration.
+
 ## What release testing covers
 
-The v1.1.1 release passed its Home Assistant and Node.js checks against the tagged sources on `cormier-runners`. All four public downloads matched the release build. Tests cover Home Assistant configuration, entity updates, OAuth bearer permissions at the HTTP endpoint, Alexa request handling, source outages, and temperature validation with simulated Pentair equipment. A live Alexa account-linking session and operation of your physical Echo and Pentair panel are field checks for the installation.
+The v1.2.0 release passed its Home Assistant, Alexa, packaging, and Docker bridge checks against the tagged sources on `cormier-runners`. All five public downloads matched the release build. The bridge tests cover signed requests, replay rejection, permissions, temperature limits, and controller configuration. Physical Pentair and Echo testing is tracked on the public roadmap.
 
 See [[Releases and Maintenance]] for the local test commands.

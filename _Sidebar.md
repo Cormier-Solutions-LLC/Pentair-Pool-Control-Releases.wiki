@@ -5,6 +5,7 @@
 - [[Install Home Assistant Integration]]
 - [[Alexa Options]]
   - [[Native Alexa Skill]]
+  - [[Standalone Alexa Bridge]]
   - [[Alexa Smart Home and Emulated Hue]]
 - [[Troubleshooting and Verification]]
 - [[Releases and Maintenance]]
