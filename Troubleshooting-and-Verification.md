@@ -22,6 +22,6 @@ Start at the panel and check each layer separately.
 
 ## What release testing covers
 
-The v1.1.0 release passed five Home Assistant tests and six Node.js skill tests against the tagged sources. Tests cover Home Assistant configuration, entity updates, OAuth bearer permissions at the HTTP endpoint, Alexa request handling, source outages, and temperature validation with simulated Pentair equipment. A live Alexa account-linking session and operation of your physical Echo and Pentair panel are field checks for the installation.
+The v1.1.1 release passed its Home Assistant and Node.js checks against the tagged sources on `cormier-runners`. All four public downloads matched the release build. Tests cover Home Assistant configuration, entity updates, OAuth bearer permissions at the HTTP endpoint, Alexa request handling, source outages, and temperature validation with simulated Pentair equipment. A live Alexa account-linking session and operation of your physical Echo and Pentair panel are field checks for the installation.
 
 See [[Releases and Maintenance]] for the local test commands.

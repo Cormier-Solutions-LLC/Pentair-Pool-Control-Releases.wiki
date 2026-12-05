@@ -1,5 +1,7 @@
 Pentair Pool Control connects Home Assistant to a Pentair ScreenLogic or IntelliCenter installation through the corresponding Home Assistant adapter. Create named controls for lights, circuits, water temperature, and heater setpoints, then choose how Alexa should reach them.
 
+**Current release** [v1.1.1](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/tag/v1.1.1)
+
 ## Start here
 
 1. [[Controller Compatibility]] compares IntelliCenter and ScreenLogic equipment and shows which controls the project can expose.
