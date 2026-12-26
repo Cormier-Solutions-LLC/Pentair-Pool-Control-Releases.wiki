@@ -31,3 +31,7 @@ Start at the panel and check each layer separately.
 The v1.2.0 release passed its Home Assistant, Alexa, packaging, and Docker bridge checks against the tagged sources on `cormier-runners`. All five public downloads matched the release build. The bridge tests cover signed requests, replay rejection, permissions, temperature limits, and controller configuration. Physical Pentair and Echo testing is tracked on the public roadmap.
 
 See [[Releases and Maintenance]] for the local test commands.
+
+## Missing controls or delayed state
+
+Check the configured alias, its source availability and the signed-in user’s read and control permissions. After a command, wait for a new panel reading. Check state before retrying. See [[Release 1.3.0]].

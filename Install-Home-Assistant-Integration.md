@@ -35,3 +35,7 @@ Use **Reconfigure** on the Pentair Pool Control entry to edit its display name, 
 To upgrade the integration, keep a Home Assistant backup and replace the project folder with the one from the new matching release ZIP. Restart Home Assistant and verify the original adapter and one alias before testing voice control. Keep the integration and the AWS Lambda assets on compatible versions. The native Alexa HTTP endpoint was introduced in v1.1.0.
 
 Next, choose your [[Alexa Options]] or use [[Troubleshooting and Verification]].
+
+## Verify control discovery after upgrading
+
+Version 1.3.0 adds the authenticated `list_controls` operation to the existing Pentair endpoint. Check the result with a user who can read your aliases. Disabled aliases and original adapter entities should be absent. Read-only users should see no write actions. See [[Release 1.3.0]].

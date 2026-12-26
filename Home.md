@@ -1,6 +1,6 @@
 Pentair Pool Control connects Alexa to ScreenLogic and IntelliCenter through Home Assistant or a standalone Docker bridge. Both setups support configured lights, circuits, water temperature, and heater setpoints.
 
-**Current release** [v1.2.0](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/tag/v1.2.0) adds the standalone Alexa Docker bridge.
+**Current release** [v1.3.0](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/tag/v1.3.0) adds permission-aware discovery of configured Home Assistant aliases.
 
 ## Start here
 
@@ -17,3 +17,5 @@ Pentair Pool Control connects Alexa to ScreenLogic and IntelliCenter through Hom
 - [[Releases and Maintenance]] explains the downloads, checksums, local tests, and release workflow.
 
 [Download the latest release](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/latest) · [Public roadmap](https://github.com/orgs/Cormier-Solutions-LLC/projects/9)
+
+[[Release 1.3.0]]

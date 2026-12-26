@@ -7,12 +7,12 @@ Run this Docker container on a computer that can reach the pool controller over 
 
 Choose one controller per container. The supported commands are circuit or light on/off and status, last reported water temperature, heating setpoint read, and bounded heating setpoint write. Names and available controls depend on the equipment. Setpoint writes use whole degrees in the panel's native unit. For control, test a light under observation and compare its state with the panel.
 
-## Download v1.2.0
+## Download v1.3.0
 
-- [Standalone Docker bridge ZIP](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/download/v1.2.0/pentair-alexa-bridge-1.2.0.zip)
-- [Alexa Lambda ZIP](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/download/v1.2.0/pentair-alexa-lambda-1.2.0.zip)
-- [Alexa US English interaction model](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/download/v1.2.0/pentair-alexa-en-US-1.2.0.json)
-- [SHA-256 checksums](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/download/v1.2.0/pentair-pool-control-1.2.0-sha256.txt)
+- [Standalone Docker bridge ZIP](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/download/v1.3.0/pentair-alexa-bridge-1.3.0.zip)
+- [Alexa Lambda ZIP](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/download/v1.3.0/pentair-alexa-lambda-1.3.0.zip)
+- [Alexa US English interaction model](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/download/v1.3.0/pentair-alexa-en-US-1.3.0.json)
+- [SHA-256 checksums](https://github.com/Cormier-Solutions-LLC/Pentair-Pool-Control-Releases/releases/download/v1.3.0/pentair-pool-control-1.3.0-sha256.txt)
 
 Use matching versions and follow [[Releases and Maintenance]] to verify the files.
 
